@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkaryawebsite||=[]).push([[375],{375(e,o,t){t.r(o);var s=t(43),n=t(262),a=t(418),i=t(789),r=t(579);function c(){return(0,r.jsxs)("div",{className:"page container",children:[(0,r.jsx)(a.e,{tag:"The journey",title:"From a bench in my room to boards on a production line",lede:"How I got from a first oscilloscope to designing FPGA platforms: school, the team, two co-ops, and the projects in between."}),(0,r.jsx)(n.A,{items:i.t})]})}const l=s.memo(c);t.d(o,["default",0,l])}}]);
+//# sourceMappingURL=375.49cb5c2f.chunk.js.map
