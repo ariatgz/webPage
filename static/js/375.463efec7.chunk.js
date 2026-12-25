@@ -1,2 +1,0 @@
-"use strict";(globalThis.webpackChunkaryawebsite||=[]).push([[375],{375(e,s,t){t.r(s);var o=t(43),a=t(262),i=t(418),r=t(789),l=t(579);function c(){return(0,l.jsxs)("div",{className:"wrap page",children:[(0,l.jsx)(i.e,{title:"How I got here",lede:"From a first oscilloscope to designing FPGA platforms: school, the team, two co-ops, and the projects in between. Oldest first."}),(0,l.jsx)(a.A,{items:r.t})]})}const n=o.memo(c);t.d(s,["default",0,n])}}]);
-//# sourceMappingURL=375.463efec7.chunk.js.map
