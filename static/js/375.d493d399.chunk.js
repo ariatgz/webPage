@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkaryawebsite||=[]).push([[375],{375(e,s,t){t.r(s);var r=t(43),a=t(262),i=t(418),n=t(789),d=t(579);function l(){return(0,d.jsxs)("div",{className:"wrap page",children:[(0,d.jsx)(i.e,{title:"Journey",lede:"Work terms, the design team, school, and where it started. Newest first."}),(0,d.jsx)(a.A,{items:n.t})]})}const o=r.memo(l);t.d(s,["default",0,o])}}]);
+//# sourceMappingURL=375.d493d399.chunk.js.map
